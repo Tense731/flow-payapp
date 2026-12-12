@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Dashboard — FlowPay</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2300C853'/%3E%3Cpath d='M15 33c4-1.5 6-8 9-12 1.8-2 4-3.2 6-3.2' stroke='%23050806' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tailwind.css">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/lucide.js"></script>
+<script src="js/chart.js"></script>
+<link rel="modulepreload" href="js/chunks/chunk-O3CGMZVD.js">
+<link rel="modulepreload" href="js/chunks/chunk-PDZZDW32.js">
+<link rel="modulepreload" href="js/chunks/chunk-24AXBOD2.js">
+<link rel="modulepreload" href="js/chunks/chunk-DDR2KZWO.js">
+<link rel="modulepreload" href="js/chunks/chunk-HYTL2IVW.js">
+<link rel="modulepreload" href="js/chunks/chunk-WOYRRHF2.js">
+<link rel="modulepreload" href="js/chunks/chunk-VS4UPMJ4.js">
+<link rel="modulepreload" href="js/chunks/chunk-3VFUPV6Q.js">
+<link rel="modulepreload" href="js/chunks/chunk-WYBSCXA6.js">
+<link rel="modulepreload" href="js/chunks/chunk-CNQU2A3L.js">
+<link rel="modulepreload" href="js/chunks/chunk-WLKGJMSK.js">
+<link rel="modulepreload" href="js/chunks/chunk-IO6YUXLT.js">
+<link rel="modulepreload" href="js/chunks/chunk-6LJA6QIN.js">
+<link rel="modulepreload" href="js/chunks/chunk-G4R5HP4M.js">
+<link rel="modulepreload" href="js/chunks/chunk-CMFIHFCZ.js">
+<link rel="modulepreload" href="js/chunks/chunk-I6SR7HBW.js">
+<link rel="modulepreload" href="js/chunks/chunk-V3I7JEPO.js">
+<link rel="modulepreload" href="js/chunks/chunk-273HIZZR.js">
+<link rel="modulepreload" href="js/chunks/chunk-BHQSCONC.js">
+<link rel="modulepreload" href="js/chunks/chunk-3E7JS2DC.js">
+<link rel="modulepreload" href="js/chunks/chunk-OU6KJEEP.js">
+<link rel="modulepreload" href="js/chunks/chunk-YEU54KOX.js">
+<link rel="modulepreload" href="js/chunks/chunk-FHTYL5JR.js">
+<link rel="modulepreload" href="js/chunks/chunk-IC6546Y4.js">
+<link rel="modulepreload" href="js/chunks/chunk-QRIFBUE4.js">
+<link rel="modulepreload" href="js/chunks/chunk-ZZGJXCUD.js">
+<link rel="modulepreload" href="js/chunks/chunk-CP65U6EI.js">
+<link rel="modulepreload" href="js/chunks/chunk-TRDA7G5C.js">
+<link rel="modulepreload" href="js/chunks/chunk-MZDYT23L.js">
+<link rel="modulepreload" href="js/chunks/chunk-CLS7RJEW.js">
+<link rel="modulepreload" href="js/chunks/chunk-LL4SEVKT.js">
+<link rel="modulepreload" href="js/chunks/chunk-MMK3LA6F.js">
+<link rel="modulepreload" href="js/chunks/chunk-LTVIHDTG.js">
+<link rel="modulepreload" href="js/chunks/chunk-Q6MHHPZQ.js">
+<link rel="modulepreload" href="js/chunks/chunk-FBQNH3SH.js">
+<link rel="modulepreload" href="js/chunks/chunk-Y3ZRH5VH.js">
+<link rel="modulepreload" href="js/chunks/chunk-PN5RSNZF.js">
+<link rel="modulepreload" href="js/chunks/chunk-OBJDLHGM.js">
+<link rel="modulepreload" href="js/chunks/chunk-J3NEOJX5.js">
+<link rel="modulepreload" href="js/chunks/chunk-R7FHHPSJ.js">
+<link rel="modulepreload" href="js/chunks/chunk-25VK42JI.js">
+<link rel="modulepreload" href="js/chunks/chunk-YIXJVND2.js">
+</head>
+<body class="bg-base text-ink">
+<aside id="shell-sidebar"></aside>
+<div class="app-main">
+  <header id="shell-topbar"></header>
+  <main id="dashboard-main" class="px-5 lg:px-8 py-6 lg:py-8 max-w-[1200px] mx-auto w-full">
+
+<div class="flex flex-wrap items-end justify-between gap-4 mb-7">
+      <div>
+        <h2 class="font-display font-bold text-[26px] lg:text-3xl tracking-tight" id="greeting"><span class="skeleton" style="width:120px;height:24px"></span></h2>
+        <p class="text-sm mt-1" style="color:var(--muted)" id="today-line"><span class="skeleton" style="width:200px;height:16px"></span></p>
+      </div>
+      <div class="flex gap-2.5">
+        <a href="receive.html" class="btn btn-dark btn-md"><i data-lucide="download" class="w-4 h-4"></i>Deposit</a>
+        <a href="send.html" class="btn btn-primary btn-md"><i data-lucide="send" class="w-4 h-4"></i>Send</a>
+      </div>
+    </div>
+
+    <div class="dashboard-overview grid lg:grid-cols-3 gap-5 mb-6">
+      <div class="dashboard-balance card-elevated p-6 lg:col-span-2 relative overflow-hidden">
+        <div class="hero-bg"><div class="orb orb-1" style="opacity:.25"></div></div>
+        <div class="relative">
+          <div class="flex flex-wrap items-start justify-between gap-3 mb-5">
+<div>
+              <p class="text-[11px] font-bold tracking-widest" style="color:var(--muted)">TOTAL BALANCE</p>
+              <p class="font-display font-bold text-[26px]" id="total-balance"><span class="skeleton" style="width:100px;height:28px"></span></p>
+            </div>
+             <span class="pill pill-success" id="price-state">Loading prices?</span>
+          </div>
+          <div class="h-[180px] mb-5"><canvas id="portfolio-chart"></canvas></div>
+          <div class="dashboard-actions grid grid-cols-2 sm:grid-cols-5 gap-2">
+            <a href="send.html" class="btn btn-primary btn-md"><i data-lucide="send" class="w-4 h-4"></i>Send</a>
+            <a href="receive.html" class="btn btn-dark btn-md"><i data-lucide="download" class="w-4 h-4"></i>Receive</a>
+            <a href="buy.html" class="btn btn-dark btn-md"><i data-lucide="circle-plus" class="w-4 h-4"></i>Buy</a>
+            <a href="sell.html" class="btn btn-dark btn-md"><i data-lucide="circle-minus" class="w-4 h-4"></i>Sell</a>
+            <a href="cashout.html" class="btn btn-dark btn-md"><i data-lucide="landmark" class="w-4 h-4"></i>Cash Out</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-market space-y-5">
+<div class="card p-5">
+          <div class="flex items-center justify-between mb-4">
+            <p class="font-display font-bold">USDT rate</p>
+            <span class="pill pill-success" id="usdt-price-state">Loading?</span>
+          </div>
+      <p class="font-display font-bold text-[22px]" id="usdt-rate"><span class="skeleton" style="width:80px;height:24px"></span></p>
+          <p class="text-xs mt-1" style="color:var(--muted)" id="usdt-rate-desc"><span class="skeleton" style="width:180px;height:14px"></span></p>
+          <a href="p2p.html" class="btn btn-dark btn-sm btn-block mt-4">Open marketplace</a>
+        </div>
+        <div class="card p-5">
+          <p class="font-display font-bold mb-3">Quick cash-out</p>
+          <p class="text-sm mb-4" style="color:var(--sub)">Bank cash-out is not available yet. Provider integration and approval are required.</p>
+          <a href="cashout.html" class="btn btn-primary btn-md btn-block"><i data-lucide="landmark" class="w-4 h-4"></i>Cash-out availability</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard-content grid lg:grid-cols-3 gap-5">
+      <div class="lg:col-span-2">
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="font-display font-bold text-lg">Assets</h3>
+          <a href="wallet.html" class="text-sm font-semibold" style="color:var(--green-accent)">View wallet</a>
+        </div>
+        <div class="space-y-3" id="dash-assets"></div>
+      </div>
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="font-display font-bold text-lg">Recent activity</h3>
+          <a href="transactions.html" class="text-sm font-semibold" style="color:var(--green-accent)">View all</a>
+        </div>
+        <div class="card p-2" id="dash-activity"></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+<div id="shell-mobile"></div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="js/data/mock.js"></script>
+<script src="js/firebase.config.js"></script>
+<script src="js/firebase.js"></script>
+<script src="js/privy-bridge.js"></script>
+<script type="module" src="js/privy.js"></script>
+<script src="js/api.js"></script>
+<script src="js/portfolio.js"></script>
+<script src="js/embedded-pages.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/wallet.js"></script>
+<script src="js/p2p.js"></script>
+<script src="js/transactions.js"></script>
+<script>document.addEventListener('DOMContentLoaded', () => DashboardPage.boot());</script>
+</body>
+</html>

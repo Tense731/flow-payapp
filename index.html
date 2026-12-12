@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>FlowPay — Crypto In. Naira Out.</title>
+<meta name="description" content="Send, receive, trade and cash out crypto with a simple and secure experience built for everyday payments in Nigeria.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2300C853'/%3E%3Cpath d='M15 33c4-1.5 6-8 9-12 1.8-2 4-3.2 6-3.2' stroke='%23050806' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tailwind.css">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/lucide.js"></script>
+<script src="js/chart.js"></script>
+<link rel="modulepreload" href="js/chunks/chunk-O3CGMZVD.js">
+<link rel="modulepreload" href="js/chunks/chunk-PDZZDW32.js">
+<link rel="modulepreload" href="js/chunks/chunk-24AXBOD2.js">
+<link rel="modulepreload" href="js/chunks/chunk-DDR2KZWO.js">
+<link rel="modulepreload" href="js/chunks/chunk-HYTL2IVW.js">
+<link rel="modulepreload" href="js/chunks/chunk-WOYRRHF2.js">
+<link rel="modulepreload" href="js/chunks/chunk-VS4UPMJ4.js">
+<link rel="modulepreload" href="js/chunks/chunk-3VFUPV6Q.js">
+<link rel="modulepreload" href="js/chunks/chunk-WYBSCXA6.js">
+<link rel="modulepreload" href="js/chunks/chunk-CNQU2A3L.js">
+<link rel="modulepreload" href="js/chunks/chunk-WLKGJMSK.js">
+<link rel="modulepreload" href="js/chunks/chunk-IO6YUXLT.js">
+<link rel="modulepreload" href="js/chunks/chunk-6LJA6QIN.js">
+<link rel="modulepreload" href="js/chunks/chunk-G4R5HP4M.js">
+<link rel="modulepreload" href="js/chunks/chunk-CMFIHFCZ.js">
+<link rel="modulepreload" href="js/chunks/chunk-I6SR7HBW.js">
+<link rel="modulepreload" href="js/chunks/chunk-V3I7JEPO.js">
+<link rel="modulepreload" href="js/chunks/chunk-273HIZZR.js">
+<link rel="modulepreload" href="js/chunks/chunk-BHQSCONC.js">
+<link rel="modulepreload" href="js/chunks/chunk-3E7JS2DC.js">
+<link rel="modulepreload" href="js/chunks/chunk-OU6KJEEP.js">
+<link rel="modulepreload" href="js/chunks/chunk-YEU54KOX.js">
+<link rel="modulepreload" href="js/chunks/chunk-FHTYL5JR.js">
+<link rel="modulepreload" href="js/chunks/chunk-IC6546Y4.js">
+<link rel="modulepreload" href="js/chunks/chunk-QRIFBUE4.js">
+<link rel="modulepreload" href="js/chunks/chunk-ZZGJXCUD.js">
+<link rel="modulepreload" href="js/chunks/chunk-CP65U6EI.js">
+<link rel="modulepreload" href="js/chunks/chunk-TRDA7G5C.js">
+<link rel="modulepreload" href="js/chunks/chunk-MZDYT23L.js">
+<link rel="modulepreload" href="js/chunks/chunk-CLS7RJEW.js">
+<link rel="modulepreload" href="js/chunks/chunk-LL4SEVKT.js">
+<link rel="modulepreload" href="js/chunks/chunk-MMK3LA6F.js">
+<link rel="modulepreload" href="js/chunks/chunk-LTVIHDTG.js">
+<link rel="modulepreload" href="js/chunks/chunk-Q6MHHPZQ.js">
+<link rel="modulepreload" href="js/chunks/chunk-FBQNH3SH.js">
+<link rel="modulepreload" href="js/chunks/chunk-Y3ZRH5VH.js">
+<link rel="modulepreload" href="js/chunks/chunk-PN5RSNZF.js">
+<link rel="modulepreload" href="js/chunks/chunk-OBJDLHGM.js">
+<link rel="modulepreload" href="js/chunks/chunk-J3NEOJX5.js">
+<link rel="modulepreload" href="js/chunks/chunk-R7FHHPSJ.js">
+<link rel="modulepreload" href="js/chunks/chunk-25VK42JI.js">
+<link rel="modulepreload" href="js/chunks/chunk-YIXJVND2.js">
+</head>
+<body class="landing-page bg-base text-ink">
+
+<header class="landing-header fixed top-0 inset-x-0 z-50 glass" style="border-bottom:1px solid var(--border)">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 h-[72px] flex items-center gap-8">
+    <a href="#" class="flex items-center gap-2.5">
+      <svg width="32" height="32" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="13" fill="url(#lg1)"/><path d="M14 30.5c4.5-1.5 6.5-9 10-13 2-2.2 4.5-3.5 7-3.5" stroke="#04140B" stroke-width="3.4" stroke-linecap="round"/><path d="M14 21.5c4.5 1.5 6.5 9 10 13 2 2.2 4.5 3.5 7 3.5" stroke="#04140B" stroke-width="3.4" stroke-linecap="round" opacity=".55"/><defs><linearGradient id="lg1" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#19E68C"/><stop offset="1" stop-color="#00C853"/></linearGradient></defs></svg>
+      <span class="font-display font-bold text-[17px] tracking-tight">FlowPay</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-sub">
+      <a href="#how" class="hover:text-ink transition-colors">How it works</a>
+      <a href="#p2p" class="hover:text-ink transition-colors">P2P Marketplace</a>
+      <a href="#escrow" class="hover:text-ink transition-colors">Escrow</a>
+      <a href="#security" class="hover:text-ink transition-colors">Security</a>
+      <a href="#faq" class="hover:text-ink transition-colors">FAQ</a>
+    </nav>
+    <div class="flex-1"></div>
+    <a href="login.html" class="landing-signin btn btn-ghost btn-md hidden sm:inline-flex">Sign in</a>
+    <a href="signup.html" class="btn btn-primary btn-md"><i data-lucide="rocket" class="w-4 h-4"></i>Get Started</a>
+    <button class="icon-btn lg:hidden" id="menu-btn" aria-label="Open navigation" aria-expanded="false" aria-controls="mobile-menu"><i data-lucide="menu"></i></button>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden px-5 pb-4 flex flex-col gap-1 text-sm" style="color:var(--sub)">
+    <a href="#how" class="py-2.5">How it works</a>
+    <a href="#p2p" class="py-2.5">P2P Marketplace</a>
+    <a href="#escrow" class="py-2.5">Escrow</a>
+    <a href="#security" class="py-2.5">Security</a>
+    <a href="#faq" class="py-2.5">FAQ</a>
+    <a href="login.html" class="py-2.5 font-semibold text-ink">Sign in</a>
+  </div>
+</header>
+
+<section class="landing-hero relative overflow-hidden pt-[140px] pb-16 lg:pt-[170px] lg:pb-24">
+  <div class="hero-bg"><div class="grid-bg"></div><div class="orb orb-1"></div><div class="orb orb-2"></div><div class="orb orb-3"></div></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div>
+      <div class="chip mb-6 reveal"><span class="dot-live"></span>Now live in Nigeria · USDT on Base</div>
+      <h1 class="font-display font-extrabold tracking-tight text-[42px] leading-[1.05] sm:text-6xl lg:text-[68px] reveal">
+        Crypto In.<br><span class="text-gradient">Naira Out.</span>
+      </h1>
+      <p class="text-lg mt-6 max-w-xl leading-relaxed reveal" style="color:var(--sub)">
+        Send, receive, trade and cash out crypto with a simple and secure experience built for everyday payments.
+      </p>
+      <div class="flex flex-wrap gap-3.5 mt-9 reveal">
+        <a href="signup.html" class="btn btn-primary btn-lg"><i data-lucide="arrow-right" class="w-4.5 h-4.5 w-[18px] h-[18px]"></i>Get Started</a>
+        <a href="#p2p" class="btn btn-dark btn-lg"><i data-lucide="store" class="w-[18px] h-[18px]"></i>Explore P2P</a>
+      </div>
+      <div class="flex flex-wrap gap-x-10 gap-y-4 mt-12 reveal">
+        <div><p class="font-display font-bold text-2xl">48,213</p><p class="text-xs mt-0.5" style="color:var(--muted)">Verified users</p></div>
+        <div><p class="font-display font-bold text-2xl">₦6.4B</p><p class="text-xs mt-0.5" style="color:var(--muted)">NGN paid out</p></div>
+        <div><p class="font-display font-bold text-2xl">99.98%</p><p class="text-xs mt-0.5" style="color:var(--muted)">Escrow uptime</p></div>
+      </div>
+    </div>
+
+    <div class="relative reveal">
+      <div class="landing-preview card-elevated p-6 lg:p-7 relative z-10" style="box-shadow:0 40px 100px -30px rgba(0,0,0,.85)">
+        <div class="flex items-center justify-between mb-5">
+          <div><p class="text-[11px] font-bold tracking-widest" style="color:var(--muted)">TOTAL BALANCE</p>
+          <p class="font-display font-bold text-[28px] mt-1">$2,450.82</p></div>
+          <span class="pill pill-success"><i data-lucide="trending-up" class="w-3 h-3"></i>+4.28% today</span>
+        </div>
+        <div class="h-[130px] mb-5"><canvas id="hero-chart"></canvas></div>
+        <div class="landing-preview-actions grid grid-cols-5 gap-2 mb-5">
+          <button class="btn btn-primary btn-sm"><i data-lucide="send" class="w-3.5 h-3.5"></i>Send</button>
+          <button class="btn btn-dark btn-sm"><i data-lucide="download" class="w-3.5 h-3.5"></i>Receive</button>
+          <button class="btn btn-dark btn-sm"><i data-lucide="circle-plus" class="w-3.5 h-3.5"></i>Buy</button>
+          <button class="btn btn-dark btn-sm"><i data-lucide="circle-minus" class="w-3.5 h-3.5"></i>Sell</button>
+          <button class="btn btn-dark btn-sm"><i data-lucide="landmark" class="w-3.5 h-3.5"></i>Cash Out</button>
+        </div>
+        <div class="space-y-2.5">
+          <div class="flex items-center gap-3 p-3 rounded-2xl" style="background:var(--bg2);border:1px solid var(--border)">
+            <span class="w-9 h-9 rounded-xl flex items-center justify-center" style="background:rgba(0,200,83,.12)"><i data-lucide="circle-dollar-sign" class="w-4 h-4 text-green-400"></i></span>
+            <div class="flex-1"><p class="text-sm font-semibold">USDT</p><p class="text-[11px]" style="color:var(--muted)">Tether USD · Base</p></div>
+            <div class="text-right"><p class="text-sm font-bold">1,450.00</p><p class="text-[11px]" style="color:var(--sub)">$1,450.00</p></div>
+          </div>
+          <div class="flex items-center gap-3 p-3 rounded-2xl" style="background:var(--bg2);border:1px solid var(--border)">
+            <span class="w-9 h-9 rounded-xl flex items-center justify-center" style="background:rgba(0,200,83,.12)"><i data-lucide="coins" class="w-4 h-4 text-green-400"></i></span>
+            <div class="flex-1"><p class="text-sm font-semibold">ETH</p><p class="text-[11px]" style="color:var(--muted)">Ethereum · Base</p></div>
+            <div class="text-right"><p class="text-sm font-bold">2.083</p><p class="text-[11px]" style="color:var(--sub)">$500.82</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="hidden xl:flex card p-4 absolute -left-10 top-16 z-20 items-center gap-3" style="animation:drift 7s ease-in-out infinite alternate">
+        <span class="w-9 h-9 rounded-xl flex items-center justify-center" style="background:rgba(0,200,83,.12)"><i data-lucide="lock" class="w-4 h-4 text-green-400"></i></span>
+        <div><p class="text-xs font-semibold">Escrow locked</p><p class="text-[11px]" style="color:var(--muted)">200 USDT · Order FP-ORD-90331</p></div>
+      </div>
+      <div class="hidden xl:flex card p-4 absolute -right-6 bottom-10 z-20 items-center gap-3" style="animation:drift 9s ease-in-out infinite alternate-reverse">
+        <span class="w-9 h-9 rounded-xl flex items-center justify-center" style="background:rgba(56,189,248,.1)"><i data-lucide="landmark" class="w-4 h-4 text-sky-400"></i></span>
+        <div><p class="text-xs font-semibold">Cash-out completed</p><p class="text-[11px]" style="color:var(--muted)">₦304,000 · GTBank ****1234</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-8" style="border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 overflow-hidden">
+    <p class="text-[11px] font-bold tracking-[.18em] text-center mb-5" style="color:var(--muted)">SUPPORTED ASSETS</p>
+    <div class="marquee">
+      <div class="flex gap-12 items-center pr-12" id="ticker"></div>
+      <div class="flex gap-12 items-center pr-12" id="ticker-2"></div>
+    </div>
+  </div>
+</section>
+
+<section id="how" class="py-20 lg:py-28 relative">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl mb-14 reveal">
+      <p class="text-[11px] font-bold tracking-[.18em] mb-3" style="color:var(--green-accent)">HOW FLOWPAY WORKS</p>
+      <h2 class="font-display font-bold text-3xl lg:text-[40px] tracking-tight leading-tight">From crypto to your bank in four steps</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="card p-6 card-hover reveal"><span class="w-11 h-11 rounded-2xl flex items-center justify-center mb-5" style="background:linear-gradient(135deg,rgba(0,200,83,.16),rgba(8,127,70,.06));border:1px solid var(--border)"><i data-lucide="user-plus" class="w-5 h-5" style="color:var(--green-accent)"></i></span><p class="text-[11px] font-bold tracking-widest mb-1.5" style="color:var(--muted)">STEP 01</p><h3 class="font-display font-bold mb-2">Create account</h3><p class="text-sm leading-relaxed" style="color:var(--sub)">Sign up in under two minutes with your email and phone number.</p></div>
+      <div class="card p-6 card-hover reveal"><span class="w-11 h-11 rounded-2xl flex items-center justify-center mb-5" style="background:linear-gradient(135deg,rgba(0,200,83,.16),rgba(8,127,70,.06));border:1px solid var(--border)"><i data-lucide="wallet" class="w-5 h-5" style="color:var(--green-accent)"></i></span><p class="text-[11px] font-bold tracking-widest mb-1.5" style="color:var(--muted)">STEP 02</p><h3 class="font-display font-bold mb-2">Connect wallet</h3><p class="text-sm leading-relaxed" style="color:var(--sub)">Link MetaMask or deposit USDT directly on the Base network.</p></div>
+      <div class="card p-6 card-hover reveal"><span class="w-11 h-11 rounded-2xl flex items-center justify-center mb-5" style="background:linear-gradient(135deg,rgba(0,200,83,.16),rgba(8,127,70,.06));border:1px solid var(--border)"><i data-lucide="store" class="w-5 h-5" style="color:var(--green-accent)"></i></span><p class="text-[11px] font-bold tracking-widest mb-1.5" style="color:var(--muted)">STEP 03</p><h3 class="font-display font-bold mb-2">Trade on P2P</h3><p class="text-sm leading-relaxed" style="color:var(--sub)">Buy or sell USDT with verified traders at rates you choose.</p></div>
+      <div class="card p-6 card-hover reveal"><span class="w-11 h-11 rounded-2xl flex items-center justify-center mb-5" style="background:linear-gradient(135deg,rgba(0,200,83,.16),rgba(8,127,70,.06));border:1px solid var(--border)"><i data-lucide="landmark" class="w-5 h-5" style="color:var(--green-accent)"></i></span><p class="text-[11px] font-bold tracking-widest mb-1.5" style="color:var(--muted)">STEP 04</p><h3 class="font-display font-bold mb-2">Cash out to NGN</h3><p class="text-sm leading-relaxed" style="color:var(--sub)">Naira lands in any Nigerian bank account, usually in minutes.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="p2p" class="py-20 lg:py-28" style="background:var(--bg2)">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="flex flex-wrap items-end justify-between gap-6 mb-12 reveal">
+      <div class="max-w-xl">
+        <p class="text-[11px] font-bold tracking-[.18em] mb-3" style="color:var(--green-accent)">P2P MARKETPLACE</p>
+        <h2 class="font-display font-bold text-3xl lg:text-[40px] tracking-tight leading-tight">Trade USDT with people, not platforms</h2>
+        <p class="mt-4 leading-relaxed" style="color:var(--sub)">Escrow-protected trades with verified Nigerian traders. Bank transfer, Opay, PalmPay and Moniepoint — your money never leaves the country.</p>
+      </div>
+      <a href="login.html" class="btn btn-primary btn-lg">Start trading</a>
+    </div>
+    <div class="grid md:grid-cols-3 gap-5" id="p2p-preview"></div>
+  </div>
+</section>
+
+<section id="calculator" class="py-20 lg:py-28 relative overflow-hidden">
+  <div class="hero-bg"><div class="orb orb-2"></div></div>
+  <div class="relative max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal">
+      <p class="text-[11px] font-bold tracking-[.18em] mb-3" style="color:var(--green-accent)">CRYPTO TO NGN</p>
+      <h2 class="font-display font-bold text-3xl lg:text-[40px] tracking-tight leading-tight">Know your Naira before you sell</h2>
+      <p class="mt-4 leading-relaxed" style="color:var(--sub)">Real-time P2P rates, one transparent fee, zero hidden charges. What you see is what lands in your bank.</p>
+      <ul class="mt-7 space-y-3.5">
+        <li class="flex items-center gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><i data-lucide="check" class="w-4 h-4 text-green-400"></i></span><span class="text-sm" style="color:var(--sub)">Flat ₦2,000 fee per cash-out — no percentage cuts</span></li>
+        <li class="flex items-center gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><i data-lucide="check" class="w-4 h-4 text-green-400"></i></span><span class="text-sm" style="color:var(--sub)">Payouts to 20+ Nigerian banks and fintech apps</span></li>
+        <li class="flex items-center gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><i data-lucide="check" class="w-4 h-4 text-green-400"></i></span><span class="text-sm" style="color:var(--sub)">Rate locked the moment your trade starts</span></li>
+      </ul>
+    </div>
+    <div class="card-elevated p-7 lg:p-8 reveal">
+      <p class="text-[11px] font-bold tracking-widest mb-5" style="color:var(--muted)">INSTANT CONVERTER</p>
+      <div class="card p-5 mb-4" style="background:var(--bg2)">
+        <label class="label">You sell</label>
+        <div class="flex items-center gap-3">
+          <input id="calc-input" type="number" class="input font-display font-bold text-2xl" style="background:transparent;border:none;box-shadow:none;padding:0;font-size:2rem" value="500" min="0">
+          <span class="pill pill-muted flex-shrink-0">USDT</span>
+        </div>
+      </div>
+      <div class="flex justify-center -my-2 relative z-10"><span class="w-10 h-10 rounded-full flex items-center justify-center" style="background:var(--elevated);border:1px solid var(--border)"><i data-lucide="arrow-down" class="w-4 h-4" style="color:var(--green-accent)"></i></span></div>
+      <div class="card p-5 mt-4 mb-5" style="background:rgba(0,200,83,.05);border-color:rgba(0,200,83,.25)">
+        <label class="label" style="color:var(--green-accent)">You receive</label>
+        <p class="font-display font-bold text-[32px] text-gradient" id="calc-output">₦758,000</p>
+        <p class="text-xs mt-1" style="color:var(--muted)">After flat ₦2,000 fee · lands in minutes</p>
+      </div>
+      <div class="flex justify-between text-xs py-2" style="color:var(--sub)"><span>Rate</span><span class="font-semibold" style="color:var(--ink)">₦1,520.00 / USDT</span></div>
+      <div class="flex justify-between text-xs py-2" style="color:var(--sub)"><span>Subtotal</span><span class="font-semibold" style="color:var(--ink)" id="calc-sub">₦760,000</span></div>
+      <div class="flex justify-between text-xs py-2" style="color:var(--sub)"><span>Fee</span><span class="font-semibold" style="color:var(--ink)">₦2,000</span></div>
+      <a href="login.html" class="btn btn-primary btn-lg btn-block mt-5">Cash out now</a>
+    </div>
+  </div>
+</section>
+
+<section id="escrow" class="py-20 lg:py-28" style="background:var(--bg2)">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 grid lg:grid-cols-2 gap-14 items-center">
+    <div class="reveal order-2 lg:order-1">
+      <div class="card-elevated p-7">
+        <p class="text-[11px] font-bold tracking-widest mb-6" style="color:var(--muted)">ESCROW PROTECTION</p>
+        <div class="timeline">
+          <div class="tl-step done"><span class="tl-dot"><i data-lucide="check" class="w-3.5 h-3.5"></i></span><p class="font-semibold text-sm">Seller locks USDT</p><p class="text-xs mt-0.5" style="color:var(--muted)">Crypto is held by FlowPay smart escrow the moment a trade opens.</p></div>
+          <div class="tl-step done"><span class="tl-dot"><i data-lucide="check" class="w-3.5 h-3.5"></i></span><p class="font-semibold text-sm">Buyer pays directly</p><p class="text-xs mt-0.5" style="color:var(--muted)">Bank transfer or fintech payment — straight to the counterparty.</p></div>
+          <div class="tl-step current"><span class="tl-dot"><span class="w-2 h-2 rounded-full" style="background:var(--green-accent)"></span></span><p class="font-semibold text-sm">Both confirm</p><p class="text-xs mt-0.5" style="color:var(--muted)">Seller verifies the payment, then releases the crypto.</p></div>
+          <div class="tl-step"><span class="tl-dot"><span class="w-2 h-2 rounded-full" style="background:#24382C"></span></span><p class="font-semibold text-sm opacity-40">Trade complete</p><p class="text-xs mt-0.5" style="color:var(--muted)">Crypto hits the buyer's wallet. Naira hits the seller's bank.</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal order-1 lg:order-2">
+      <p class="text-[11px] font-bold tracking-[.18em] mb-3" style="color:var(--green-accent)">TRUST BY DESIGN</p>
+      <h2 class="font-display font-bold text-3xl lg:text-[40px] tracking-tight leading-tight">Nobody runs away with your money</h2>
+      <p class="mt-4 leading-relaxed" style="color:var(--sub)">Every P2P trade is backed by smart-contract escrow. If anything goes wrong, funds stay frozen until FlowPay support reviews the evidence and resolves the dispute.</p>
+      <div class="grid sm:grid-cols-2 gap-4 mt-8">
+        <div class="card p-5"><i data-lucide="lock" class="w-5 h-5 mb-3" style="color:var(--green-accent)"></i><p class="font-semibold text-sm mb-1">Smart escrow</p><p class="text-xs leading-relaxed" style="color:var(--muted)">Funds locked on Base until both parties confirm.</p></div>
+        <div class="card p-5"><i data-lucide="gavel" class="w-5 h-5 mb-3" style="color:var(--green-accent)"></i><p class="font-semibold text-sm mb-1">Human dispute review</p><p class="text-xs leading-relaxed" style="color:var(--muted)">Real specialists, 24-hour SLA, evidence-based.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="security" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8">
+    <div class="max-w-2xl mb-14 reveal">
+      <p class="text-[11px] font-bold tracking-[.18em] mb-3" style="color:var(--green-accent)">SECURITY</p>
+      <h2 class="font-display font-bold text-3xl lg:text-[40px] tracking-tight leading-tight">Serious protection for serious money</h2>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5" id="security-grid"></div>
+  </div>
+</section>
+
+<section id="faq" class="py-20 lg:py-28" style="background:var(--bg2)">
+  <div class="max-w-3xl mx-auto px-5 lg:px-8">
+    <div class="text-center mb-12 reveal">
+      <p class="text-[11px] font-bold tracking-[.18em] mb-3" style="color:var(--green-accent)">FAQ</p>
+      <h2 class="font-display font-bold text-3xl lg:text-[40px] tracking-tight">Questions, answered</h2>
+    </div>
+    <div class="space-y-3" id="faq-list"></div>
+  </div>
+</section>
+
+<section class="py-20 lg:py-24 relative overflow-hidden">
+  <div class="hero-bg"><div class="grid-bg"></div><div class="orb orb-1"></div></div>
+  <div class="relative max-w-4xl mx-auto px-5 text-center reveal">
+    <h2 class="font-display font-bold text-3xl lg:text-5xl tracking-tight leading-tight">Ready to move money<br><span class="text-gradient">your way?</span></h2>
+    <p class="mt-5 text-lg" style="color:var(--sub)">Join 48,213+ Nigerians trading crypto with confidence.</p>
+    <div class="flex flex-wrap justify-center gap-3.5 mt-9">
+      <a href="signup.html" class="btn btn-primary btn-lg"><i data-lucide="rocket" class="w-[18px] h-[18px]"></i>Create free account</a>
+      <a href="login.html" class="btn btn-dark btn-lg">Sign in</a>
+    </div>
+  </div>
+</section>
+
+<footer style="border-top:1px solid var(--border)">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 py-14">
+    <div class="grid md:grid-cols-5 gap-10">
+      <div class="md:col-span-2">
+        <div class="flex items-center gap-2.5 mb-4">
+          <svg width="28" height="28" viewBox="0 0 48 48" fill="none"><rect width="48" height="48" rx="13" fill="url(#lg2)"/><path d="M14 30.5c4.5-1.5 6.5-9 10-13 2-2.2 4.5-3.5 7-3.5" stroke="#04140B" stroke-width="3.4" stroke-linecap="round"/><path d="M14 21.5c4.5 1.5 6.5 9 10 13 2 2.2 4.5 3.5 7 3.5" stroke="#04140B" stroke-width="3.4" stroke-linecap="round" opacity=".55"/><defs><linearGradient id="lg2" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#19E68C"/><stop offset="1" stop-color="#00C853"/></linearGradient></defs></svg>
+          <span class="font-display font-bold text-lg">FlowPay</span>
+        </div>
+        <p class="text-sm leading-relaxed max-w-xs" style="color:var(--muted)">Crypto In. Naira Out. The simple, secure way to pay, trade and cash out crypto in Nigeria.</p>
+        <div class="flex gap-2.5 mt-5">
+          <button class="icon-btn"><i data-lucide="twitter"></i></button>
+          <button class="icon-btn"><i data-lucide="message-circle"></i></button>
+          <button class="icon-btn"><i data-lucide="github"></i></button>
+        </div>
+      </div>
+      <div><p class="text-[11px] font-bold tracking-widest mb-4" style="color:var(--muted)">PRODUCT</p><ul class="space-y-2.5 text-sm" style="color:var(--sub)"><li><a href="#how" class="hover:text-ink">How it works</a></li><li><a href="#p2p" class="hover:text-ink">P2P Marketplace</a></li><li><a href="#calculator" class="hover:text-ink">Crypto to NGN</a></li><li><a href="#escrow" class="hover:text-ink">Escrow protection</a></li></ul></div>
+      <div><p class="text-[11px] font-bold tracking-widest mb-4" style="color:var(--muted)">COMPANY</p><ul class="space-y-2.5 text-sm" style="color:var(--sub)"><li><a href="#" class="hover:text-ink">About</a></li><li><a href="#" class="hover:text-ink">Careers</a></li><li><a href="#" class="hover:text-ink">Blog</a></li><li><a href="#" class="hover:text-ink">Press kit</a></li></ul></div>
+      <div><p class="text-[11px] font-bold tracking-widest mb-4" style="color:var(--muted)">LEGAL</p><ul class="space-y-2.5 text-sm" style="color:var(--sub)"><li><a href="#" class="hover:text-ink">Terms of service</a></li><li><a href="#" class="hover:text-ink">Privacy policy</a></li><li><a href="#" class="hover:text-ink">KYC & AML</a></li><li><a href="#" class="hover:text-ink">Risk disclosure</a></li></ul></div>
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-4 mt-12 pt-7 text-xs" style="border-top:1px solid var(--border);color:var(--muted)">
+      <p>© 2026 FlowPay Technologies Ltd. All rights reserved.</p>
+      <p class="flex items-center gap-2"><i data-lucide="shield-check" class="w-3.5 h-3.5" style="color:var(--green-accent)"></i>Demo frontend — no real funds are held or moved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/data/mock.js"></script>
+<script src="js/privy-bridge.js"></script>
+<script type="module" src="js/privy.js"></script>
+<script src="js/api.js"></script>
+<script src="js/embedded-pages.js"></script>
+<script src="js/ui.js"></script>
+<script>
+const menuButton = document.getElementById('menu-btn');
+const mobileMenu = document.getElementById('mobile-menu');
+menuButton.addEventListener('click', () => {
+  const open = mobileMenu.classList.contains('hidden');
+  mobileMenu.classList.toggle('hidden', !open);
+  menuButton.setAttribute('aria-expanded', String(open));
+});
+function closeLandingMenu() { mobileMenu.classList.add('hidden'); menuButton.setAttribute('aria-expanded', 'false'); }
+document.querySelectorAll('#mobile-menu a').forEach(a => a.addEventListener('click', closeLandingMenu));
+document.addEventListener('keydown', event => { if (event.key === 'Escape') closeLandingMenu(); });
+
+const assets = [
+  ['USDT', 'Tether USD', true],
+  ['USDC', 'USD Coin', true],
+  ['ETH', 'Ethereum', true],
+  ['BTC', 'Bitcoin', true],
+  ['BNB', 'BNB', true],
+  ['SOL', 'Solana', true],
+  ['XRP', 'XRP', true],
+  ['ADA', 'Cardano', true],
+  ['DOGE', 'Dogecoin', true],
+  ['TRX', 'TRON', true]
+];
+const tickerHTML = assets.map(([s, n, live]) =>
+  '<div class="flex items-center gap-3">' +
+  UI.assetLogo(s, 40) +
+  '<div><p class="font-semibold text-sm">' + s + '</p><p class="text-[11px]" style="color:var(--muted)">' + n + '</p></div>' +
+  (live ? '<span class="pill pill-success">Live</span>' : '<span class="pill pill-muted">Soon</span>') + '</div>').join('');
+document.getElementById('ticker').innerHTML = tickerHTML;
+document.getElementById('ticker-2').innerHTML = tickerHTML;
+
+const previewOffers = [
+  { name: 'Chidi E.', avatar: 'CE', verified: true, completion: 98.7, trades: 1245, rate: 1520, available: 5000, payment: 'Bank Transfer' },
+  { name: 'Tunde B.', avatar: 'TB', verified: true, completion: 99.1, trades: 2103, rate: 1528, available: 8000, payment: 'Bank Transfer' },
+  { name: 'Sandra M.', avatar: 'SM', verified: true, completion: 98.9, trades: 1530, rate: 1508, available: 4800, payment: 'Moniepoint' }
+];
+document.getElementById('p2p-preview').innerHTML = previewOffers.map(o =>
+  '<div class="card p-6 card-hover reveal"><div class="flex items-center gap-3 mb-5">' + UI.avatarHTML(o.avatar, 44) +
+  '<div class="min-w-0 flex-1"><div class="flex items-center gap-1.5"><span class="font-semibold text-sm">' + o.name + '</span>' +
+  (o.verified ? '<i data-lucide="badge-check" class="w-4 h-4" style="color:var(--green-accent)"></i>' : '') + '</div>' +
+  '<p class="text-xs" style="color:var(--muted)">' + o.trades.toLocaleString() + ' trades</p></div>' +
+  '<span class="flex items-center gap-1.5 text-[11px] font-semibold" style="color:var(--green-accent)"><span class="dot-live"></span>Online</span></div>' +
+  '<p class="font-display font-bold text-2xl mb-1">₦' + o.rate.toLocaleString() + ' <span class="text-sm font-semibold" style="color:var(--sub)">/ USDT</span></p>' +
+  '<p class="text-xs mb-5" style="color:var(--muted)">Available: ' + o.available.toLocaleString() + ' USDT · ' + o.payment + '</p>' +
+  '<div class="flex items-center gap-2 text-xs mb-5" style="color:var(--sub)"><span class="chip"><i data-lucide="percent" class="w-3 h-3"></i>' + o.completion + '% completion</span></div>' +
+  '<a href="login.html" class="btn btn-primary btn-md btn-block">Buy USDT</a></div>').join('');
+
+const securityItems = [
+  ['shield-check', 'Smart-contract escrow', 'Every P2P trade is locked in audited escrow contracts on Base. Funds cannot be touched by FlowPay or the counterparty until both sides confirm.'],
+  ['smartphone', 'Two-factor authentication', 'TOTP-based 2FA on every login and sensitive action, with device binding and session revocation.'],
+  ['scan-face', 'Bank account verification', 'Account names are verified against your identity before your first payout — no misrouted Naira.'],
+  ['activity', '24/7 fraud monitoring', 'Velocity, device and wallet-pattern analysis flags anomalies for human review before money moves.'],
+  ['lock', 'Withdrawal protection', 'Address allowlists, cool-down periods and optional withdrawal whitelists on every cash-out.'],
+  ['server', 'Encryption at rest & transit', 'AES-256 encryption for stored data, TLS 1.3 in transit. Private keys never touch the browser.']
+];
+document.getElementById('security-grid').innerHTML = securityItems.map(([i, t, d]) =>
+  '<div class="card p-6 card-hover reveal"><span class="w-11 h-11 rounded-2xl flex items-center justify-center mb-5" style="background:linear-gradient(135deg,rgba(0,200,83,.16),rgba(8,127,70,.06));border:1px solid var(--border)"><i data-lucide="' + i + '" class="w-5 h-5" style="color:var(--green-accent)"></i></span><h3 class="font-display font-bold mb-2">' + t + '</h3><p class="text-sm leading-relaxed" style="color:var(--sub)">' + d + '</p></div>').join('');
+
+const faqs = [
+  ['How long does a cash-out take?', 'Most cash-outs to Nigerian banks complete within 2–10 minutes during business hours. Transfers to fintech apps (Opay, PalmPay, Moniepoint) are usually instant. Large amounts may take longer if additional verification is required.'],
+  ['What does FlowPay charge?', 'P2P trades are free for buyers. Sellers pay a flat ₦2,000 fee per completed trade, and cash-outs carry the same flat fee. On-chain network fees (paid to Base validators) are shown before you confirm any send.'],
+  ['How does escrow protect me?', 'When a trade opens, the crypto is locked in a smart contract. The buyer pays the seller directly. Only when the seller confirms the payment does the contract release the crypto. If either party raises a dispute, the funds stay frozen until support resolves it.'],
+  ['Which networks are supported?', 'FlowPay currently supports USDT on Base — fast transactions with fees under a cent. USDC, ETH and BTC, plus Ethereum and Tron networks, are coming soon.'],
+  ['Is FlowPay regulated?', 'FlowPay Technologies Ltd. operates under Nigerian fintech regulations and follows full KYC/AML procedures. Identity verification is required before your first cash-out.']
+];
+document.getElementById('faq-list').innerHTML = faqs.map(([q, a]) =>
+  '<div class="faq-item reveal"><button class="faq-q">' + q + '<i data-lucide="chevron-down" class="w-4 h-4"></i></button><div class="faq-a"><div>' + a + '</div></div></div>').join('');
+document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => {
+  const item = q.parentElement;
+  const a = item.querySelector('.faq-a');
+  const open = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(x => { x.classList.remove('open'); x.querySelector('.faq-a').style.maxHeight = 0; });
+  if (!open) { item.classList.add('open'); a.style.maxHeight = a.scrollHeight + 'px'; }
+}));
+
+const calcIn = document.getElementById('calc-input');
+const updateCalc = () => {
+  const usdt = parseFloat(calcIn.value) || 0;
+  const sub = Math.round(usdt * 1520);
+  document.getElementById('calc-sub').textContent = UI.fmtNGN(sub);
+  document.getElementById('calc-output').textContent = UI.fmtNGN(Math.max(0, sub - 2000));
+};
+calcIn.addEventListener('input', updateCalc);
+updateCalc();
+
+const revealObs = new IntersectionObserver(entries => entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } }), { threshold: .12 });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+lucide.createIcons();
+
+if (typeof Chart !== 'undefined') {
+  const ctx = document.getElementById('hero-chart');
+  Chart.defaults.font.family = 'Inter';
+  const data = [2280, 2312, 2295, 2340, 2318, 2366, 2390, 2372, 2405, 2388, 2420, 2445, 2412, 2458, 2470, 2440, 2462, 2490, 2475, 2502, 2468, 2495, 2518, 2490, 2525, 2508, 2540, 2515, 2560, 2450.82];
+  new Chart(ctx, {
+    type: 'line',
+    data: { labels: data.map((_, i) => i), datasets: [{ data, borderColor: '#19E68C', borderWidth: 2.5, pointRadius: 0, pointHoverRadius: 5, pointBackgroundColor: '#19E68C', tension: .45, fill: true, backgroundColor: (c) => { const g = c.chart.ctx.createLinearGradient(0, 0, 0, 140); g.addColorStop(0, 'rgba(0,200,83,.22)'); g.addColorStop(1, 'rgba(0,200,83,0)'); return g; } }] },
+    options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false }, tooltip: { enabled: false } }, scales: { x: { display: false }, y: { display: false } }, interaction: { intersect: false } }
+  });
+}
+</script>
+</body>
+</html>

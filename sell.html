@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Sell Crypto — FlowPay</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2300C853'/%3E%3Cpath d='M15 33c4-1.5 6-8 9-12 1.8-2 4-3.2 6-3.2' stroke='%23050806' stroke-width='4' fill='none' stroke-linecap='round'%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tailwind.css">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/lucide.js"></script>
+<link rel="modulepreload" href="js/chunks/chunk-O3CGMZVD.js">
+<link rel="modulepreload" href="js/chunks/chunk-PDZZDW32.js">
+<link rel="modulepreload" href="js/chunks/chunk-24AXBOD2.js">
+<link rel="modulepreload" href="js/chunks/chunk-DDR2KZWO.js">
+<link rel="modulepreload" href="js/chunks/chunk-HYTL2IVW.js">
+<link rel="modulepreload" href="js/chunks/chunk-WOYRRHF2.js">
+<link rel="modulepreload" href="js/chunks/chunk-VS4UPMJ4.js">
+<link rel="modulepreload" href="js/chunks/chunk-3VFUPV6Q.js">
+<link rel="modulepreload" href="js/chunks/chunk-WYBSCXA6.js">
+<link rel="modulepreload" href="js/chunks/chunk-CNQU2A3L.js">
+<link rel="modulepreload" href="js/chunks/chunk-WLKGJMSK.js">
+<link rel="modulepreload" href="js/chunks/chunk-IO6YUXLT.js">
+<link rel="modulepreload" href="js/chunks/chunk-6LJA6QIN.js">
+<link rel="modulepreload" href="js/chunks/chunk-G4R5HP4M.js">
+<link rel="modulepreload" href="js/chunks/chunk-CMFIHFCZ.js">
+<link rel="modulepreload" href="js/chunks/chunk-I6SR7HBW.js">
+<link rel="modulepreload" href="js/chunks/chunk-V3I7JEPO.js">
+<link rel="modulepreload" href="js/chunks/chunk-273HIZZR.js">
+<link rel="modulepreload" href="js/chunks/chunk-BHQSCONC.js">
+<link rel="modulepreload" href="js/chunks/chunk-3E7JS2DC.js">
+<link rel="modulepreload" href="js/chunks/chunk-OU6KJEEP.js">
+<link rel="modulepreload" href="js/chunks/chunk-YEU54KOX.js">
+<link rel="modulepreload" href="js/chunks/chunk-FHTYL5JR.js">
+<link rel="modulepreload" href="js/chunks/chunk-IC6546Y4.js">
+<link rel="modulepreload" href="js/chunks/chunk-QRIFBUE4.js">
+<link rel="modulepreload" href="js/chunks/chunk-ZZGJXCUD.js">
+<link rel="modulepreload" href="js/chunks/chunk-CP65U6EI.js">
+<link rel="modulepreload" href="js/chunks/chunk-TRDA7G5C.js">
+<link rel="modulepreload" href="js/chunks/chunk-MZDYT23L.js">
+<link rel="modulepreload" href="js/chunks/chunk-CLS7RJEW.js">
+<link rel="modulepreload" href="js/chunks/chunk-LL4SEVKT.js">
+<link rel="modulepreload" href="js/chunks/chunk-MMK3LA6F.js">
+<link rel="modulepreload" href="js/chunks/chunk-LTVIHDTG.js">
+<link rel="modulepreload" href="js/chunks/chunk-Q6MHHPZQ.js">
+<link rel="modulepreload" href="js/chunks/chunk-FBQNH3SH.js">
+<link rel="modulepreload" href="js/chunks/chunk-Y3ZRH5VH.js">
+<link rel="modulepreload" href="js/chunks/chunk-PN5RSNZF.js">
+<link rel="modulepreload" href="js/chunks/chunk-OBJDLHGM.js">
+<link rel="modulepreload" href="js/chunks/chunk-J3NEOJX5.js">
+<link rel="modulepreload" href="js/chunks/chunk-R7FHHPSJ.js">
+<link rel="modulepreload" href="js/chunks/chunk-25VK42JI.js">
+<link rel="modulepreload" href="js/chunks/chunk-YIXJVND2.js">
+</head>
+<body class="bg-base text-ink">
+<aside id="shell-sidebar"></aside>
+<div class="app-main">
+  <header id="shell-topbar"></header>
+  <main class="px-5 lg:px-8 py-6 lg:py-8 max-w-[1000px] mx-auto w-full">
+
+    <div class="grid lg:grid-cols-5 gap-6">
+      <div class="lg:col-span-3">
+        <div class="card p-6 lg:p-7">
+          <div class="flex items-center justify-between mb-6">
+            <h2 class="font-display font-bold text-xl">Sell USDT</h2>
+            <span class="chip"><span class="dot-live"></span>₦1,505 mid-market</span>
+          </div>
+          <div class="mb-5">
+            <div class="flex items-center justify-between mb-2">
+              <label class="label !mb-0">You sell (USDT)</label>
+              <span class="text-xs" style="color:var(--muted)">Balance: <span id="sell-balance" class="font-semibold" style="color:var(--ink)">—</span></span>
+            </div>
+            <div class="card p-4" style="background:var(--bg2)">
+              <div class="flex items-center gap-3">
+                <input type="number" class="input font-display font-bold text-3xl" style="background:transparent;border:none;box-shadow:none;padding:0;font-size:2.1rem" id="sell-usdt" min="0" step="0.01" placeholder="0.00">
+                <span class="pill pill-muted flex-shrink-0">USDT</span>
+              </div>
+              <div class="flex gap-2 mt-3">
+                <button class="btn btn-dark btn-sm" onclick="document.getElementById('sell-usdt').value=10;document.getElementById('sell-usdt').dispatchEvent(new Event('input'))">10</button>
+                <button class="btn btn-dark btn-sm" onclick="document.getElementById('sell-usdt').value=50;document.getElementById('sell-usdt').dispatchEvent(new Event('input'))">50</button>
+                <button class="btn btn-dark btn-sm" onclick="document.getElementById('sell-usdt').value=100;document.getElementById('sell-usdt').dispatchEvent(new Event('input'))">100</button>
+                <button class="btn btn-dark btn-sm" onclick="document.getElementById('sell-usdt').value=document.getElementById('sell-usdt').max;document.getElementById('sell-usdt').dispatchEvent(new Event('input'))">Max</button>
+              </div>
+            </div>
+          </div>
+          <div class="mb-5">
+            <label class="label">Payout account</label>
+            <select class="select" id="sell-bank"></select>
+          </div>
+          <div class="space-y-2.5 text-sm py-3 mb-6" style="border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+            <div class="flex justify-between"><span style="color:var(--sub)">Rate</span><span class="font-semibold" id="sell-rate">—</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Buyer</span><span class="font-semibold" id="sell-buyer">—</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Payment method</span><span class="font-semibold" id="sell-payment">—</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Buyer limits</span><span class="font-semibold" id="sell-limits">—</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Estimated payout</span><span class="font-semibold" id="sell-ngn">—</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Fee</span><span class="font-semibold" id="sell-fee">—</span></div>
+            <div class="flex justify-between items-center pt-2.5" style="border-top:1px solid var(--border)">
+              <span class="font-semibold">You'll receive</span>
+              <span class="font-display font-bold text-xl text-gradient" id="sell-receive">—</span>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" id="btn-sell" disabled><i data-lucide="badge-dollar-sign" class="w-4 h-4"></i>Sell USDT</button>
+          <p class="text-[11px] text-center mt-3 flex items-center justify-center gap-1.5" style="color:var(--muted)"><i data-lucide="lock" class="w-3 h-3" style="color:var(--green-accent)"></i>Your USDT is locked in escrow until the buyer pays</p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2">
+        <p class="text-[11px] font-bold tracking-widest mb-3" style="color:var(--muted)">BEST BUYERS</p>
+        <div class="space-y-3" id="offer-picker"></div>
+        <div class="card p-5 mt-5">
+          <div class="flex items-center gap-2.5 mb-3">
+            <i data-lucide="landmark" class="w-4 h-4" style="color:var(--green-accent)"></i>
+            <p class="font-semibold text-sm">Naira lands fast</p>
+          </div>
+          <p class="text-xs leading-relaxed" style="color:var(--sub)">Payouts go straight to your linked Nigerian bank or fintech account — usually within minutes of confirmation.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+<div id="shell-mobile"></div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="js/data/mock.js"></script>
+<script src="js/firebase.config.js"></script>
+<script src="js/firebase.js"></script>
+<script src="js/privy-bridge.js"></script>
+<script type="module" src="js/privy.js"></script>
+<script src="js/api.js"></script>
+<script src="js/embedded-pages.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/wallet.js"></script>
+<script src="js/p2p.js"></script>
+<script src="js/transactions.js"></script>
+<script>document.addEventListener('DOMContentLoaded', () => SellPage.boot());</script>
+</body>
+</html>

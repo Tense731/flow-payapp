@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Cash Out — FlowPay</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2300C853'/%3E%3Cpath d='M15 33c4-1.5 6-8 9-12 1.8-2 4-3.2 6-3.2' stroke='%23050806' stroke-width='4' fill='none' stroke-linecap='round'%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tailwind.css">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/lucide.js"></script>
+<link rel="modulepreload" href="js/chunks/chunk-O3CGMZVD.js">
+<link rel="modulepreload" href="js/chunks/chunk-PDZZDW32.js">
+<link rel="modulepreload" href="js/chunks/chunk-24AXBOD2.js">
+<link rel="modulepreload" href="js/chunks/chunk-DDR2KZWO.js">
+<link rel="modulepreload" href="js/chunks/chunk-HYTL2IVW.js">
+<link rel="modulepreload" href="js/chunks/chunk-WOYRRHF2.js">
+<link rel="modulepreload" href="js/chunks/chunk-VS4UPMJ4.js">
+<link rel="modulepreload" href="js/chunks/chunk-3VFUPV6Q.js">
+<link rel="modulepreload" href="js/chunks/chunk-WYBSCXA6.js">
+<link rel="modulepreload" href="js/chunks/chunk-CNQU2A3L.js">
+<link rel="modulepreload" href="js/chunks/chunk-WLKGJMSK.js">
+<link rel="modulepreload" href="js/chunks/chunk-IO6YUXLT.js">
+<link rel="modulepreload" href="js/chunks/chunk-6LJA6QIN.js">
+<link rel="modulepreload" href="js/chunks/chunk-G4R5HP4M.js">
+<link rel="modulepreload" href="js/chunks/chunk-CMFIHFCZ.js">
+<link rel="modulepreload" href="js/chunks/chunk-I6SR7HBW.js">
+<link rel="modulepreload" href="js/chunks/chunk-V3I7JEPO.js">
+<link rel="modulepreload" href="js/chunks/chunk-273HIZZR.js">
+<link rel="modulepreload" href="js/chunks/chunk-BHQSCONC.js">
+<link rel="modulepreload" href="js/chunks/chunk-3E7JS2DC.js">
+<link rel="modulepreload" href="js/chunks/chunk-OU6KJEEP.js">
+<link rel="modulepreload" href="js/chunks/chunk-YEU54KOX.js">
+<link rel="modulepreload" href="js/chunks/chunk-FHTYL5JR.js">
+<link rel="modulepreload" href="js/chunks/chunk-IC6546Y4.js">
+<link rel="modulepreload" href="js/chunks/chunk-QRIFBUE4.js">
+<link rel="modulepreload" href="js/chunks/chunk-ZZGJXCUD.js">
+<link rel="modulepreload" href="js/chunks/chunk-CP65U6EI.js">
+<link rel="modulepreload" href="js/chunks/chunk-TRDA7G5C.js">
+<link rel="modulepreload" href="js/chunks/chunk-MZDYT23L.js">
+<link rel="modulepreload" href="js/chunks/chunk-CLS7RJEW.js">
+<link rel="modulepreload" href="js/chunks/chunk-LL4SEVKT.js">
+<link rel="modulepreload" href="js/chunks/chunk-MMK3LA6F.js">
+<link rel="modulepreload" href="js/chunks/chunk-LTVIHDTG.js">
+<link rel="modulepreload" href="js/chunks/chunk-Q6MHHPZQ.js">
+<link rel="modulepreload" href="js/chunks/chunk-FBQNH3SH.js">
+<link rel="modulepreload" href="js/chunks/chunk-Y3ZRH5VH.js">
+<link rel="modulepreload" href="js/chunks/chunk-PN5RSNZF.js">
+<link rel="modulepreload" href="js/chunks/chunk-OBJDLHGM.js">
+<link rel="modulepreload" href="js/chunks/chunk-J3NEOJX5.js">
+<link rel="modulepreload" href="js/chunks/chunk-R7FHHPSJ.js">
+<link rel="modulepreload" href="js/chunks/chunk-25VK42JI.js">
+<link rel="modulepreload" href="js/chunks/chunk-YIXJVND2.js">
+</head>
+<body class="bg-base text-ink">
+<aside id="shell-sidebar"></aside>
+<div class="app-main">
+  <header id="shell-topbar"></header>
+  <main class="px-5 lg:px-8 py-6 lg:py-8 max-w-[1000px] mx-auto w-full">
+
+    <div class="grid lg:grid-cols-5 gap-6">
+      <div class="lg:col-span-3">
+        <div class="card p-6 lg:p-7" id="cashout-card">
+          <div class="flex items-center justify-between mb-6">
+            <h2 class="font-display font-bold text-xl">Cash out USDT</h2>
+            <span class="chip"><span class="dot-live"></span>₦1,520 / USDT</span>
+          </div>
+          <div class="mb-5">
+            <div class="flex items-center justify-between mb-2">
+              <label class="label !mb-0">Amount (USDT)</label>
+              <span class="text-xs" style="color:var(--muted)">Balance: <span id="co-balance" class="font-semibold" style="color:var(--ink)">—</span></span>
+            </div>
+            <div class="card p-4" style="background:var(--bg2)">
+              <div class="flex items-center gap-3">
+                <input type="number" class="input font-display font-bold text-3xl" style="background:transparent;border:none;box-shadow:none;padding:0;font-size:2.1rem" id="co-amount" min="0" step="0.01" placeholder="0.00">
+                <span class="pill pill-muted flex-shrink-0">USDT</span>
+              </div>
+              <div class="flex gap-2 mt-3">
+                <button class="btn btn-dark btn-sm" data-coamt="10">10</button>
+                <button class="btn btn-dark btn-sm" data-coamt="50">50</button>
+                <button class="btn btn-dark btn-sm" data-coamt="100">100</button>
+                <button class="btn btn-dark btn-sm" data-coamt="500">500</button>
+                <button class="btn btn-dark btn-sm" id="co-max">Max</button>
+              </div>
+            </div>
+            <p class="field-error" id="co-err"></p>
+          </div>
+          <div class="mb-5">
+            <label class="label">Receive in</label>
+            <select class="select" id="co-bank"></select>
+          </div>
+          <div class="space-y-2.5 text-sm py-3 mb-6" style="border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+            <div class="flex justify-between"><span style="color:var(--sub)">Rate</span><span class="font-semibold">₦1,520.00 / USDT</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Subtotal</span><span class="font-semibold" id="co-subtotal">—</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Fee</span><span class="font-semibold">₦2,000</span></div>
+            <div class="flex justify-between"><span style="color:var(--sub)">Bank</span><span class="font-semibold" id="co-bank-name">—</span></div>
+            <div class="flex justify-between items-center pt-2.5" style="border-top:1px solid var(--border)">
+              <span class="font-semibold">You'll receive</span>
+              <span class="font-display font-bold text-xl text-gradient" id="co-receive">—</span>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" id="btn-cashout" disabled><i data-lucide="landmark" class="w-4 h-4"></i>Cash Out</button>
+          <p class="text-[11px] text-center mt-3 flex items-center justify-center gap-1.5" style="color:var(--muted)"><i data-lucide="zap" class="w-3 h-3" style="color:var(--green-accent)"></i>Usually arrives in 2–10 minutes</p>
+        </div>
+      </div>
+
+      <div class="lg:col-span-2 space-y-5">
+        <div class="card p-6">
+          <p class="font-display font-bold mb-4">How it works</p>
+          <div class="space-y-4">
+            <div class="flex gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><span class="text-xs font-bold" style="color:var(--green-accent)">1</span></span><div><p class="text-sm font-semibold">Sell USDT at market rate</p><p class="text-xs mt-0.5" style="color:var(--muted)">Rate is locked when you confirm.</p></div></div>
+            <div class="flex gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><span class="text-xs font-bold" style="color:var(--green-accent)">2</span></span><div><p class="text-sm font-semibold">We convert to NGN</p><p class="text-xs mt-0.5" style="color:var(--muted)">Flat ₦2,000 fee — nothing else.</p></div></div>
+            <div class="flex gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><span class="text-xs font-bold" style="color:var(--green-accent)">3</span></span><div><p class="text-sm font-semibold">Naira hits your bank</p><p class="text-xs mt-0.5" style="color:var(--muted)">Any Nigerian bank, usually in minutes.</p></div></div>
+          </div>
+        </div>
+        <div class="card p-6">
+          <div class="flex items-center gap-2.5 mb-3">
+            <i data-lucide="shield-check" class="w-4 h-4" style="color:var(--green-accent)"></i>
+            <p class="font-semibold text-sm">Bank-verified payouts</p>
+          </div>
+          <p class="text-xs leading-relaxed" style="color:var(--sub)">Cash-outs only go to bank accounts verified in your name. Add or manage accounts in the Banks section.</p>
+          <a href="banks.html" class="btn btn-dark btn-sm mt-4">Manage banks</a>
+        </div>
+        <div class="card p-5 flex items-center gap-3" style="background:rgba(245,158,11,.04);border-color:rgba(245,158,11,.22)">
+          <i data-lucide="info" class="w-4 h-4 flex-shrink-0" style="color:#FBBF24"></i>
+          <p class="text-xs" style="color:var(--sub)">Cash-outs above ₦5,000,000 may require additional verification under Nigerian AML rules.</p>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+<div id="shell-mobile"></div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="js/data/mock.js"></script>
+<script src="js/firebase.config.js"></script>
+<script src="js/firebase.js"></script>
+<script src="js/privy-bridge.js"></script>
+<script type="module" src="js/privy.js"></script>
+<script src="js/api.js"></script>
+<script src="js/embedded-pages.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/wallet.js"></script>
+<script src="js/p2p.js"></script>
+<script src="js/transactions.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', async () => {
+  if (!(await API.pageBoot())) return;
+  FlowPay.render('cashout');
+  FlowPay.updateBadges();
+  const [w, banks] = await Promise.all([API.getWalletBalance(), API.getBankAccounts()]);
+  const balance = w.assets.USDT.balance;
+  document.getElementById('co-balance').textContent = UI.fmtCrypto(balance) + ' USDT';
+  const bankSel = document.getElementById('co-bank');
+  bankSel.innerHTML = banks.length ? banks.map(b => '<option value="' + b.id + '">' + UI.esc(b.name) + ' ****' + b.accountNumber.slice(-4) + (b.default ? ' (Default)' : '') + '</option>').join('') : '<option value="">No bank linked — add one first</option>';
+  const updateBankName = () => { const b = banks.find(x => x.id === bankSel.value); document.getElementById('co-bank-name').textContent = b ? b.name + ' ****' + b.accountNumber.slice(-4) : '—'; };
+  bankSel.addEventListener('change', updateBankName);
+  updateBankName();
+
+  const input = document.getElementById('co-amount');
+  const update = () => {
+    const amt = parseFloat(input.value) || 0;
+    const sub = Math.round(amt * 1520);
+    const receive = Math.max(0, sub - 2000);
+    document.getElementById('co-subtotal').textContent = amt ? UI.fmtNGN(sub) : '—';
+    document.getElementById('co-receive').textContent = amt ? UI.fmtNGN(receive) : '—';
+    const btn = document.getElementById('btn-cashout');
+    const err = document.getElementById('co-err');
+    let msg = '';
+    if (amt > 0 && amt > balance) msg = 'Insufficient USDT balance.';
+    if (amt > 0 && !bankSel.value) msg = 'Add a bank account first.';
+    err.textContent = msg;
+    err.classList.toggle('show', !!msg);
+    btn.disabled = !(amt > 0 && amt <= balance && !!bankSel.value);
+    btn.innerHTML = amt > 0 ? '<i data-lucide="landmark" class="w-4 h-4"></i>Cash Out ' + UI.fmtNGN(receive) : '<i data-lucide="landmark" class="w-4 h-4"></i>Cash Out';
+    lucide.createIcons();
+  };
+  input.addEventListener('input', update);
+  document.querySelectorAll('[data-coamt]').forEach(b => b.addEventListener('click', () => { input.value = b.dataset.coamt; update(); }));
+  document.getElementById('co-max').addEventListener('click', () => { input.value = balance; update(); });
+
+  document.getElementById('btn-cashout').addEventListener('click', () => {
+    const amt = parseFloat(input.value);
+    const bank = banks.find(b => b.id === bankSel.value);
+    const sub = Math.round(amt * 1520);
+    const receive = sub - 2000;
+    const html = UI.modalHeader('Confirm cash-out', 'Check every detail before we convert') +
+      '<div class="p-6 pt-4">' +
+      '<div class="text-center mb-5"><p class="font-display font-bold text-[32px] text-gradient">' + UI.fmtNGN(receive) + '</p><p class="text-xs" style="color:var(--muted)">to ' + UI.esc(bank.name) + ' ****' + bank.accountNumber.slice(-4) + ' · ' + UI.esc(bank.accountName) + '</p></div>' +
+      '<div class="flex justify-between py-2.5 text-sm" style="border-bottom:1px solid rgba(27,42,34,.6)"><span style="color:var(--sub)">You sell</span><span class="font-semibold">' + UI.fmtCrypto(amt) + ' USDT</span></div>' +
+      '<div class="flex justify-between py-2.5 text-sm" style="border-bottom:1px solid rgba(27,42,34,.6)"><span style="color:var(--sub)">Rate</span><span class="font-semibold">₦1,520.00 / USDT</span></div>' +
+      '<div class="flex justify-between py-2.5 text-sm" style="border-bottom:1px solid rgba(27,42,34,.6)"><span style="color:var(--sub)">Subtotal</span><span class="font-semibold">' + UI.fmtNGN(sub) + '</span></div>' +
+      '<div class="flex justify-between py-2.5 text-sm" style="border-bottom:1px solid rgba(27,42,34,.6)"><span style="color:var(--sub)">Fee</span><span class="font-semibold">₦2,000</span></div>' +
+      '<div class="mt-4 p-3.5 rounded-xl text-xs flex gap-2.5" style="background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.22);color:#FBBF24"><i data-lucide="alert-triangle" class="w-4 h-4 flex-shrink-0 mt-0.5"></i>Once converted, the transaction cannot be reversed. Confirm the account name matches the recipient.</div>' +
+      '<button class="btn btn-primary btn-lg btn-block mt-5" id="btn-confirm-co">Confirm cash-out</button>' +
+      '<button class="btn btn-ghost btn-block mt-2" onclick="UI.closeModal()">Cancel</button></div>';
+    const m = UI.modal(html, { width: 460 });
+    m.querySelector('#btn-confirm-co').addEventListener('click', async () => {
+      const btn = m.querySelector('#btn-confirm-co');
+      UI.loading(btn, true, 'Converting & sending…');
+      const res = await API.cashOut(amt, bank.id);
+      UI.loading(btn, false);
+      if (!res.ok) { UI.closeModal(); return UI.toast('error', 'Cash-out failed', res.error); }
+      UI.closeModal();
+      UI.modal(UI.modalHeader('Cash-out complete', 'Reference ' + res.tx.ref) +
+        '<div class="p-6 pt-4 text-center">' +
+        '<span class="inline-flex items-center justify-center w-20 h-20 rounded-full mb-5" style="background:rgba(0,200,83,.12);border:1px solid rgba(0,200,83,.3)"><i data-lucide="check" class="w-10 h-10" style="color:var(--green-accent)"></i></span>' +
+        '<p class="font-display font-bold text-[28px] text-gradient">' + UI.fmtNGN(res.receive) + '</p>' +
+        '<p class="text-sm mt-1" style="color:var(--sub)">' + UI.fmtCrypto(amt) + ' USDT → ' + UI.esc(res.bank.name) + ' ****' + res.bank.accountNumber.slice(-4) + '</p>' +
+        '<span class="demo-badge mt-4 inline-flex">DEMO MODE · MOCK PAYOUT</span>' +
+        '<div class="flex gap-3 mt-6">' +
+        '<a class="btn btn-dark btn-md flex-1" href="transactions.html"><i data-lucide="receipt-text"></i>View transactions</a>' +
+        '<button class="btn btn-primary btn-md flex-1" onclick="location.href=\'dashboard.html\'">Done</button></div></div>', { width: 440 });
+      FlowPay.updateBadges();
+    });
+  });
+});
+</script>
+</body>
+</html>

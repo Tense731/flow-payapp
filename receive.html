@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Receive Crypto — FlowPay</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2300C853'/%3E%3Cpath d='M15 33c4-1.5 6-8 9-12 1.8-2 4-3.2 6-3.2' stroke='%23050806' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tailwind.css">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/lucide.js"></script>
+<script src="js/qrcode.js"></script>
+<link rel="modulepreload" href="js/chunks/chunk-O3CGMZVD.js">
+<link rel="modulepreload" href="js/chunks/chunk-PDZZDW32.js">
+<link rel="modulepreload" href="js/chunks/chunk-24AXBOD2.js">
+<link rel="modulepreload" href="js/chunks/chunk-DDR2KZWO.js">
+<link rel="modulepreload" href="js/chunks/chunk-HYTL2IVW.js">
+<link rel="modulepreload" href="js/chunks/chunk-WOYRRHF2.js">
+<link rel="modulepreload" href="js/chunks/chunk-VS4UPMJ4.js">
+<link rel="modulepreload" href="js/chunks/chunk-3VFUPV6Q.js">
+<link rel="modulepreload" href="js/chunks/chunk-WYBSCXA6.js">
+<link rel="modulepreload" href="js/chunks/chunk-CNQU2A3L.js">
+<link rel="modulepreload" href="js/chunks/chunk-WLKGJMSK.js">
+<link rel="modulepreload" href="js/chunks/chunk-IO6YUXLT.js">
+<link rel="modulepreload" href="js/chunks/chunk-6LJA6QIN.js">
+<link rel="modulepreload" href="js/chunks/chunk-G4R5HP4M.js">
+<link rel="modulepreload" href="js/chunks/chunk-CMFIHFCZ.js">
+<link rel="modulepreload" href="js/chunks/chunk-I6SR7HBW.js">
+<link rel="modulepreload" href="js/chunks/chunk-V3I7JEPO.js">
+<link rel="modulepreload" href="js/chunks/chunk-273HIZZR.js">
+<link rel="modulepreload" href="js/chunks/chunk-BHQSCONC.js">
+<link rel="modulepreload" href="js/chunks/chunk-3E7JS2DC.js">
+<link rel="modulepreload" href="js/chunks/chunk-OU6KJEEP.js">
+<link rel="modulepreload" href="js/chunks/chunk-YEU54KOX.js">
+<link rel="modulepreload" href="js/chunks/chunk-FHTYL5JR.js">
+<link rel="modulepreload" href="js/chunks/chunk-IC6546Y4.js">
+<link rel="modulepreload" href="js/chunks/chunk-QRIFBUE4.js">
+<link rel="modulepreload" href="js/chunks/chunk-ZZGJXCUD.js">
+<link rel="modulepreload" href="js/chunks/chunk-CP65U6EI.js">
+<link rel="modulepreload" href="js/chunks/chunk-TRDA7G5C.js">
+<link rel="modulepreload" href="js/chunks/chunk-MZDYT23L.js">
+<link rel="modulepreload" href="js/chunks/chunk-CLS7RJEW.js">
+<link rel="modulepreload" href="js/chunks/chunk-LL4SEVKT.js">
+<link rel="modulepreload" href="js/chunks/chunk-MMK3LA6F.js">
+<link rel="modulepreload" href="js/chunks/chunk-LTVIHDTG.js">
+<link rel="modulepreload" href="js/chunks/chunk-Q6MHHPZQ.js">
+<link rel="modulepreload" href="js/chunks/chunk-FBQNH3SH.js">
+<link rel="modulepreload" href="js/chunks/chunk-Y3ZRH5VH.js">
+<link rel="modulepreload" href="js/chunks/chunk-PN5RSNZF.js">
+<link rel="modulepreload" href="js/chunks/chunk-OBJDLHGM.js">
+<link rel="modulepreload" href="js/chunks/chunk-J3NEOJX5.js">
+<link rel="modulepreload" href="js/chunks/chunk-R7FHHPSJ.js">
+<link rel="modulepreload" href="js/chunks/chunk-25VK42JI.js">
+<link rel="modulepreload" href="js/chunks/chunk-YIXJVND2.js">
+</head>
+<body class="bg-base text-ink">
+<aside id="shell-sidebar"></aside>
+<div class="app-main">
+  <header id="shell-topbar"></header>
+  <main class="px-5 lg:px-8 py-6 lg:py-8 max-w-[560px] mx-auto w-full">
+
+    <div class="card-elevated p-7 lg:p-9 text-center relative overflow-hidden">
+      <div class="hero-bg"><div class="orb orb-1" style="opacity:.2"></div></div>
+      <div class="relative">
+        <div class="flex flex-wrap justify-center mb-6 gap-2" id="coin-tabs">
+          <span class="chip"><span class="dot-live"></span>Choose a network</span>
+        </div>
+        <p class="text-[11px] font-bold tracking-widest mb-2" style="color:var(--muted)">YOUR DEPOSIT ADDRESS</p>
+        <div class="flex justify-center mb-6"><div class="qr-box" id="receive-qr"></div></div>
+        <div class="input-group mb-4">
+          <input class="input pr-24 font-mono text-xs" id="receive-address" readonly>
+          <button class="btn btn-primary btn-sm absolute right-2 top-1/2 -translate-y-1/2" id="btn-copy-address">Copy</button>
+        </div>
+        <p class="text-xs mb-1" id="coin-desc" style="color:var(--sub)"></p>
+        <div class="flex gap-2.5 justify-center mb-2">
+          <button class="btn btn-dark btn-md" id="btn-share"><i data-lucide="share-2" class="w-4 h-4"></i>Share</button>
+          <button class="btn btn-dark btn-md" id="btn-check-deposits"><i data-lucide="refresh-cw" class="w-4 h-4"></i>Check balance</button>
+          <a class="btn btn-dark btn-md" id="btn-explorer" href="#" target="_blank" rel="noopener"><i data-lucide="external-link" class="w-4 h-4"></i>Explorer</a>
+        </div>
+        <p class="text-[11px] mb-1" id="deposit-status" style="color:var(--muted)"></p>
+        <div class="p-4 rounded-2xl text-xs leading-relaxed flex gap-2.5 text-left" style="background:rgba(245,158,11,.07);border:1px solid rgba(245,158,11,.22);color:#FBBF24" id="coin-warning">
+          <i data-lucide="alert-triangle" class="w-4 h-4 flex-shrink-0 mt-0.5"></i>
+          <span id="coin-warning-text">Select a supported network before sending any assets.</span>
+        </div>
+        <div class="grid grid-cols-2 gap-3 mt-5 text-left">
+          <div class="p-3.5 rounded-2xl" style="background:var(--bg2);border:1px solid var(--border)"><p class="text-[10px] font-bold tracking-widest mb-1" style="color:var(--muted)">CONFIRMATIONS</p><p class="text-sm font-semibold" id="coin-confirm">Unavailable</p></div>
+          <div class="p-3.5 rounded-2xl" style="background:var(--bg2);border:1px solid var(--border)"><p class="text-[10px] font-bold tracking-widest mb-1" style="color:var(--muted)">MINIMUM DEPOSIT</p><p class="text-sm font-semibold" id="coin-min">Unavailable</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card p-6 mt-5">
+      <h3 class="font-display font-bold mb-3">Deposit receipts</h3>
+      <div id="deposit-receipts" class="mb-4" aria-live="polite">Checking recent deposits…</div>
+      <label class="label" for="deposit-hash">Verify an older deposit by transaction hash</label>
+      <input class="input font-mono text-xs mb-3" id="deposit-hash" autocomplete="off" placeholder="Paste the transaction hash for the selected network">
+      <button class="btn btn-dark btn-md" id="btn-verify-deposit">Verify deposit</button>
+      <p id="receipt-status" class="text-sm mt-3" role="status"></p>
+      <p class="text-xs mt-3" style="color:var(--muted)">Recent scans cover direct native transfers and supported token transfers. Receipts are saved in this browser and rechecked on-chain. Internal contract transfers may require the explorer.</p>
+    </div>
+    <div class="card p-6 mt-5">
+      <p class="font-display font-bold mb-3">How deposits work</p>
+      <div class="space-y-3.5">
+        <div class="flex gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><span class="text-xs font-bold" style="color:var(--green-accent)">1</span></span><p class="text-sm" style="color:var(--sub)">Select a coin tab, then send that asset to the address above on its network.</p></div>
+        <div class="flex gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><span class="text-xs font-bold" style="color:var(--green-accent)">2</span></span><p class="text-sm" style="color:var(--sub)">Use Check balance to read finalized holdings directly from the selected blockchain.</p></div>
+        <div class="flex gap-3"><span class="w-7 h-7 rounded-lg flex items-center justify-center flex-shrink-0" style="background:rgba(0,200,83,.12)"><span class="text-xs font-bold" style="color:var(--green-accent)">3</span></span><p class="text-sm" style="color:var(--sub)">Approve supported crypto sends inside your wallet. Fiat services and trading are not enabled yet.</p></div>
+      </div>
+    </div>
+
+  </main>
+</div>
+<div id="shell-mobile"></div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="js/data/mock.js"></script>
+<script src="js/firebase.config.js"></script>
+<script src="js/firebase.js"></script>
+<script src="js/privy-bridge.js"></script>
+<script type="module" src="js/privy.js"></script>
+<script src="js/api.js"></script>
+<script src="js/embedded-pages.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/wallet.js"></script>
+<script src="js/receive.js"></script>
+<script src="js/p2p.js"></script>
+<script src="js/transactions.js"></script>
+<script>document.addEventListener('DOMContentLoaded', () => ReceivePage.boot());</script>
+</body>
+</html>

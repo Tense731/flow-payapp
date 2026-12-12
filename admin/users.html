@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Users — FlowPay Console</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2300C853'/%3E%3Cpath d='M15 33c4-1.5 6-8 9-12 1.8-2 4-3.2 6-3.2' stroke='%23050806' stroke-width='4' fill='none' stroke-linecap='round'%3E%3C/svg%3E">
+<link rel="stylesheet" href="../css/fonts.css">
+<link rel="stylesheet" href="../css/tailwind.css">
+
+<link rel="stylesheet" href="../css/style.css">
+<script src="../js/lucide.js"></script>
+<link rel="modulepreload" href="../js/chunks/chunk-O3CGMZVD.js">
+<link rel="modulepreload" href="../js/chunks/chunk-PDZZDW32.js">
+<link rel="modulepreload" href="../js/chunks/chunk-24AXBOD2.js">
+<link rel="modulepreload" href="../js/chunks/chunk-DDR2KZWO.js">
+<link rel="modulepreload" href="../js/chunks/chunk-HYTL2IVW.js">
+<link rel="modulepreload" href="../js/chunks/chunk-WOYRRHF2.js">
+<link rel="modulepreload" href="../js/chunks/chunk-VS4UPMJ4.js">
+<link rel="modulepreload" href="../js/chunks/chunk-3VFUPV6Q.js">
+<link rel="modulepreload" href="../js/chunks/chunk-WYBSCXA6.js">
+<link rel="modulepreload" href="../js/chunks/chunk-CNQU2A3L.js">
+<link rel="modulepreload" href="../js/chunks/chunk-WLKGJMSK.js">
+<link rel="modulepreload" href="../js/chunks/chunk-IO6YUXLT.js">
+<link rel="modulepreload" href="../js/chunks/chunk-6LJA6QIN.js">
+<link rel="modulepreload" href="../js/chunks/chunk-G4R5HP4M.js">
+<link rel="modulepreload" href="../js/chunks/chunk-CMFIHFCZ.js">
+<link rel="modulepreload" href="../js/chunks/chunk-I6SR7HBW.js">
+<link rel="modulepreload" href="../js/chunks/chunk-V3I7JEPO.js">
+<link rel="modulepreload" href="../js/chunks/chunk-273HIZZR.js">
+<link rel="modulepreload" href="../js/chunks/chunk-BHQSCONC.js">
+<link rel="modulepreload" href="../js/chunks/chunk-3E7JS2DC.js">
+<link rel="modulepreload" href="../js/chunks/chunk-OU6KJEEP.js">
+<link rel="modulepreload" href="../js/chunks/chunk-YEU54KOX.js">
+<link rel="modulepreload" href="../js/chunks/chunk-FHTYL5JR.js">
+<link rel="modulepreload" href="../js/chunks/chunk-IC6546Y4.js">
+<link rel="modulepreload" href="../js/chunks/chunk-QRIFBUE4.js">
+<link rel="modulepreload" href="../js/chunks/chunk-ZZGJXCUD.js">
+<link rel="modulepreload" href="../js/chunks/chunk-CP65U6EI.js">
+<link rel="modulepreload" href="../js/chunks/chunk-TRDA7G5C.js">
+<link rel="modulepreload" href="../js/chunks/chunk-MZDYT23L.js">
+<link rel="modulepreload" href="../js/chunks/chunk-CLS7RJEW.js">
+<link rel="modulepreload" href="../js/chunks/chunk-LL4SEVKT.js">
+<link rel="modulepreload" href="../js/chunks/chunk-MMK3LA6F.js">
+<link rel="modulepreload" href="../js/chunks/chunk-LTVIHDTG.js">
+<link rel="modulepreload" href="../js/chunks/chunk-Q6MHHPZQ.js">
+<link rel="modulepreload" href="../js/chunks/chunk-FBQNH3SH.js">
+<link rel="modulepreload" href="../js/chunks/chunk-Y3ZRH5VH.js">
+<link rel="modulepreload" href="../js/chunks/chunk-PN5RSNZF.js">
+<link rel="modulepreload" href="../js/chunks/chunk-OBJDLHGM.js">
+<link rel="modulepreload" href="../js/chunks/chunk-J3NEOJX5.js">
+<link rel="modulepreload" href="../js/chunks/chunk-R7FHHPSJ.js">
+<link rel="modulepreload" href="../js/chunks/chunk-25VK42JI.js">
+<link rel="modulepreload" href="../js/chunks/chunk-YIXJVND2.js">
+</head>
+<body class="bg-base text-ink">
+<aside id="admin-sidebar"></aside>
+<div class="app-main">
+  <header id="admin-topbar"></header>
+  <main class="px-5 lg:px-8 py-6 lg:py-8 max-w-[1200px] mx-auto w-full">
+
+    <div class="flex gap-1.5 p-1.5 rounded-2xl overflow-x-auto no-scrollbar mb-5 w-fit" style="background:var(--bg2);border:1px solid var(--border)">
+      <button class="tab-btn active" data-ufilter="all">All users</button>
+      <button class="tab-btn" data-ufilter="active">Active</button>
+      <button class="tab-btn" data-ufilter="suspended">Suspended</button>
+    </div>
+
+    <div class="card overflow-hidden" id="user-table">
+      <div class="p-4"><div class="skeleton h-12 mb-3"></div><div class="skeleton h-12 mb-3"></div><div class="skeleton h-12"></div></div>
+    </div>
+
+  </main>
+</div>
+<nav id="admin-mobile-nav" class="lg:hidden fixed bottom-0 left-0 right-0 z-50"></nav>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="../js/data/mock.js"></script>
+<script src="../js/firebase.config.js"></script>
+<script src="../js/firebase.js"></script>
+<script src="../js/privy-bridge.js"></script>
+<script type="module" src="../js/privy.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/embedded-pages.js"></script>
+<script src="../js/ui.js"></script>
+<script src="../js/app.js"></script>
+<script src="../js/wallet.js"></script>
+<script src="../js/p2p.js"></script>
+<script src="../js/transactions.js"></script>
+<script src="../js/admin.js"></script>
+<script>document.addEventListener('DOMContentLoaded', () => AdminUsers.boot());</script>
+</body>
+</html>

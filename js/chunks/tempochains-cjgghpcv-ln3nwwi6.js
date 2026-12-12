@@ -1,0 +1,1 @@
+import{x as o,y as t}from"./chunk-25VK42JI.js";import"./chunk-YIXJVND2.js";import"./chunk-BHQSCONC.js";import"./chunk-CMFIHFCZ.js";import"./chunk-I6SR7HBW.js";import"./chunk-273HIZZR.js";import"./chunk-V3I7JEPO.js";import"./chunk-WYBSCXA6.js";export{o as tempo,t as tempoModerato};

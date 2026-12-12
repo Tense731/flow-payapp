@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Send Crypto — FlowPay</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2300C853'/%3E%3Cpath d='M15 33c4-1.5 6-8 9-12 1.8-2 4-3.2 6-3.2' stroke='%23050806' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/tailwind.css">
+
+<link rel="stylesheet" href="css/style.css">
+<script src="js/lucide.js"></script>
+<link rel="modulepreload" href="js/chunks/chunk-O3CGMZVD.js">
+<link rel="modulepreload" href="js/chunks/chunk-PDZZDW32.js">
+<link rel="modulepreload" href="js/chunks/chunk-24AXBOD2.js">
+<link rel="modulepreload" href="js/chunks/chunk-DDR2KZWO.js">
+<link rel="modulepreload" href="js/chunks/chunk-HYTL2IVW.js">
+<link rel="modulepreload" href="js/chunks/chunk-WOYRRHF2.js">
+<link rel="modulepreload" href="js/chunks/chunk-VS4UPMJ4.js">
+<link rel="modulepreload" href="js/chunks/chunk-3VFUPV6Q.js">
+<link rel="modulepreload" href="js/chunks/chunk-WYBSCXA6.js">
+<link rel="modulepreload" href="js/chunks/chunk-CNQU2A3L.js">
+<link rel="modulepreload" href="js/chunks/chunk-WLKGJMSK.js">
+<link rel="modulepreload" href="js/chunks/chunk-IO6YUXLT.js">
+<link rel="modulepreload" href="js/chunks/chunk-6LJA6QIN.js">
+<link rel="modulepreload" href="js/chunks/chunk-G4R5HP4M.js">
+<link rel="modulepreload" href="js/chunks/chunk-CMFIHFCZ.js">
+<link rel="modulepreload" href="js/chunks/chunk-I6SR7HBW.js">
+<link rel="modulepreload" href="js/chunks/chunk-V3I7JEPO.js">
+<link rel="modulepreload" href="js/chunks/chunk-273HIZZR.js">
+<link rel="modulepreload" href="js/chunks/chunk-BHQSCONC.js">
+<link rel="modulepreload" href="js/chunks/chunk-3E7JS2DC.js">
+<link rel="modulepreload" href="js/chunks/chunk-OU6KJEEP.js">
+<link rel="modulepreload" href="js/chunks/chunk-YEU54KOX.js">
+<link rel="modulepreload" href="js/chunks/chunk-FHTYL5JR.js">
+<link rel="modulepreload" href="js/chunks/chunk-IC6546Y4.js">
+<link rel="modulepreload" href="js/chunks/chunk-QRIFBUE4.js">
+<link rel="modulepreload" href="js/chunks/chunk-ZZGJXCUD.js">
+<link rel="modulepreload" href="js/chunks/chunk-CP65U6EI.js">
+<link rel="modulepreload" href="js/chunks/chunk-TRDA7G5C.js">
+<link rel="modulepreload" href="js/chunks/chunk-MZDYT23L.js">
+<link rel="modulepreload" href="js/chunks/chunk-CLS7RJEW.js">
+<link rel="modulepreload" href="js/chunks/chunk-LL4SEVKT.js">
+<link rel="modulepreload" href="js/chunks/chunk-MMK3LA6F.js">
+<link rel="modulepreload" href="js/chunks/chunk-LTVIHDTG.js">
+<link rel="modulepreload" href="js/chunks/chunk-Q6MHHPZQ.js">
+<link rel="modulepreload" href="js/chunks/chunk-FBQNH3SH.js">
+<link rel="modulepreload" href="js/chunks/chunk-Y3ZRH5VH.js">
+<link rel="modulepreload" href="js/chunks/chunk-PN5RSNZF.js">
+<link rel="modulepreload" href="js/chunks/chunk-OBJDLHGM.js">
+<link rel="modulepreload" href="js/chunks/chunk-J3NEOJX5.js">
+<link rel="modulepreload" href="js/chunks/chunk-R7FHHPSJ.js">
+<link rel="modulepreload" href="js/chunks/chunk-25VK42JI.js">
+<link rel="modulepreload" href="js/chunks/chunk-YIXJVND2.js">
+</head>
+<body class="bg-base text-ink">
+<aside id="shell-sidebar"></aside>
+<div class="app-main">
+  <header id="shell-topbar"></header>
+  <main class="px-5 lg:px-8 py-6 lg:py-8 max-w-[720px] mx-auto w-full">
+    <section class="card p-6 lg:p-8">
+      <h2 class="font-display font-bold text-xl mb-2">Send cryptocurrency</h2>
+      <p class="text-sm mb-6" style="color:var(--sub)">Choose the recipient network before reviewing your transfer. Approve transfers securely inside your embedded wallet. Network gas fees apply.</p>
+      <p class="text-sm p-4 mb-4 rounded-xl" id="send-unlocked-notice" role="status" hidden style="border:1px solid var(--green-dark)">Form unlocked. Review the amount and fee before approving a new transfer. No transfer was sent by the check.</p>
+      <div class="card p-4 mb-4" id="send-lock-notice" hidden style="border-color:var(--warn)">
+        <h3 class="font-semibold mb-2">Previous transfer needs checking</h3>
+        <p class="text-sm mb-3" id="send-lock-message" role="status"></p>
+        <button class="btn btn-dark btn-md" id="btn-resolve-send">Review previous attempt</button>
+      </div>
+      <div class="card p-4 mb-5" id="send-unapproved-recovery" hidden>
+        <h3 class="font-semibold mb-2">No wallet approval appeared?</h3>
+        <p class="text-sm mb-3">Use this only if no wallet confirmation appeared and you never approved this transfer. If you approved it or are unsure, keep the attempt on hold and check the explorer.</p>
+        <label class="flex items-start gap-3 text-sm"><input type="checkbox" id="send-no-approval" class="mt-1 w-5 h-5 flex-shrink-0">I did not approve this transfer in my wallet.</label>
+        <button class="btn btn-primary btn-md mt-3" id="btn-discard-unapproved" disabled>Check and unlock form</button>
+      </div>
+      <label class="label" for="send-network">Asset and network</label>
+      <select class="input mb-4" id="send-network" disabled><option>Loading networks…</option></select>
+      <label class="label" for="send-address">Recipient wallet address</label>
+      <input class="input font-mono mb-4" id="send-address" placeholder="0x…" autocomplete="off" spellcheck="false" disabled>
+      <label class="label" for="send-amount">Amount</label>
+      <input class="input mb-4" id="send-amount" inputmode="decimal" placeholder="0.001" disabled>
+      <p id="send-review" class="text-sm break-all mb-4"></p>
+      <div class="send-actions flex flex-wrap gap-3">
+        <button class="btn btn-primary btn-lg" id="btn-review" disabled>Review transfer</button>
+        <button class="btn btn-primary btn-lg" id="btn-confirm-send" disabled>Confirm and send</button>
+        <button class="btn btn-dark btn-lg" id="btn-send-status" disabled>Check transaction status</button>
+        <button class="btn btn-dark btn-lg" id="btn-new-transfer" disabled>New transfer</button>
+      </div>
+      <p class="text-sm break-words mt-5" id="send-status" role="status">Loading secure wallet…</p>
+      <label class="label mt-4" for="send-recovery-hash">Transaction hash, if your wallet or explorer shows one</label>
+      <input class="input font-mono text-xs" id="send-recovery-hash" autocomplete="off" placeholder="Paste the hash, then choose Check transaction status">
+      <a class="btn btn-dark mt-4" id="send-explorer" target="_blank" rel="noopener" hidden>View transaction on explorer</a>
+    </section>
+  </main>
+</div>
+<div id="shell-mobile"></div>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<script src="js/data/mock.js"></script>
+<script src="js/firebase.config.js"></script>
+<script src="js/firebase.js"></script>
+<script src="js/privy-bridge.js"></script>
+<script type="module" src="js/privy.js"></script>
+<script src="js/api.js"></script>
+<script src="js/embedded-pages.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/wallet.js"></script>
+<script src="js/send.js"></script>
+<script src="js/p2p.js"></script>
+<script src="js/transactions.js"></script>
+<script>document.addEventListener('DOMContentLoaded', () => SendPage.boot());</script>
+</body>
+</html>
