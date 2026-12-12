@@ -4,6 +4,10 @@ FlowPay is a Nigerian-focused fintech and Web3 application designed to simplify 
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black) ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?logo=netlify&logoColor=white)
 
+## Live demo
+
+[Launch FlowPay](https://flow-payapp.netlify.app/)
+
 ## Overview
 
 FlowPay brings crypto wallet management and Naira-oriented payment workflows together in a unified web interface, with an emphasis on everyday usability in Nigeria.
@@ -56,7 +60,7 @@ Visit `http://localhost:8000` to preview the frontend. Full functionality may re
 
 ## Deployment
 
-Hosted on Netlify. The public demo URL will be added once confirmed.
+Hosted on Netlify: https://flow-payapp.netlify.app/
 
 ## Important note
 
